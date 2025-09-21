@@ -1,0 +1,76 @@
+What is an Object? - In programming, an object is an entity and it represents a concrete thing. 
+It has characteristics (called attributes) and actions (called methods or functions).
+In Python, we create objects using a template (called a class), or we can create objects directly. 
+This process is called instantiation.
+
+For example, a car is an object:
+
+Its attributes can be: color, model, year
+
+Its actions can be: drive, park, stop
+
+What's a Characteristic of an Object? - Just like real-life objects, objects in programming have 
+attributes. They describe the object.
+
+For example, think of a box:
+
+The box’s attributes can include: size, color, material.
+
+In Python, we use variables to track the values associated with these attributes. 
+This allows us to change or vary the value later.
+
+Example: size = "big"
+Here, size is a variable (the attribute), and "big" is its value (the characteristic). 
+We can change this value later without hard coding it again.
+
+What About the Actions of My Object? - Objects can also do things — we call these actions or methods.
+
+For example, a car can:
+
+Drive
+
+Stop
+
+Park
+
+In Python, we define these actions using functions.
+We use the keyword def to create a function.
+
+Example of defining a function:
+
+def drive():
+    print("The car is driving.")
+This drive function represents the action of the car moving. 
+The function can be executed when we want the car to "drive."
+
+How Do I Create an Object with Characteristics and Actions? - To create an object in Python with 
+characteristics and actions, we use constructors.
+A constructor is a special function called __init__.
+
+When we define a class, we use __init__ to configure the initial values of the object’s attributes.
+
+Example of a constructor:
+
+class Car:
+    def __init__(self, color, model):
+        self.color = color
+        self.model = model
+
+    def drive(self):
+        print("The car is driving.")
+In this example:
+
+__init__(self, color, model) is the constructor.
+
+self.color and self.model are attributes are set when the object is created.
+
+Comprehension Questions - What is the difference between an attribute and a method?
+What does __init__ do in Python?
+What does the self keyword represent in a Python class?
+How do we create an object in Python?
+Why is it useful to use variables for attributes without hard coding values directly?
+
+Task - Create Your Own Object
+Create a Python class called Dog with the following attributes: name, age, size.
+Add a method called bark.
+Create a dog object and call the bark() method on it.

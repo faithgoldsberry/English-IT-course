@@ -1,0 +1,18 @@
+<div class="container" *ngIf="lessonList().length; else noLessons">
+  <h2>{{ subjectTitle() }}</h2>
+  <p>Select a lesson:</p>
+  <ul>
+    <li *ngFor="let l of lessonList()">
+      <a [routerLink]="['/semester-1y1', subjectKey(), l.slug]">{{ l.title }}</a>
+    </li>
+  </ul>
+  <p><a routerLink="/semester-1y1">← Back to subjects</a></p>
+</div>
+
+<ng-template #noLessons>
+  <div class="container">
+    <h2>{{ subjectTitle() }}</h2>
+    <p>No lessons configured yet.</p>
+    <p><a routerLink="/semester-1y1">← Back to subjects</a></p>
+  </div>
+</ng-template>

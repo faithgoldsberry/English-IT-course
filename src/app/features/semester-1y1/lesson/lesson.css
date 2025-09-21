@@ -1,0 +1,71 @@
+:root{
+  /* tweak these 3 to match your template */
+  --bg-page: #f0f0f0;         /* light grey page */
+  --card-bg: #ffffff;         /* white card */
+  --ink-1: #2b2b2b;          /* main text */
+  --ink-2: #6b6b6b;          /* secondary text */
+  --accent: #6cc1ff;         /* template accent (links / crumbs) */
+}
+
+body { background: var(--bg-page); }
+
+.lesson-shell{
+  display: grid;
+  place-items: start center;
+  padding: 3rem 1rem;
+}
+
+.lesson-card{
+  width: min(960px, 100%);
+  background: var(--card-bg);
+  color: var(--ink-1);
+  border-radius: 14px;
+  padding: clamp(1.25rem, 2vw, 2rem) clamp(1.25rem, 2.5vw, 2.5rem);
+  box-shadow: 0 10px 30px rgba(0,0,0,.07);
+}
+
+.lesson-header{
+  margin-bottom: 1.25rem;
+}
+
+.lesson-title{
+  font-size: clamp(1.5rem, 2.5vw, 2.1rem);
+  line-height: 1.25;
+  margin: 0 0 .25rem;
+}
+
+.crumbs{
+  display: inline-flex;
+  gap: .5rem;
+  align-items: center;
+  color: var(--ink-2);
+  font-size: .95rem;
+}
+.crumbs a{
+  color: var(--accent);
+  text-decoration: none;
+}
+.crumbs a:hover{ text-decoration: underline; }
+
+.lesson-body{
+  line-height: 1.7;
+  color: var(--ink-1);
+  font-size: 1.05rem;
+}
+
+/* Headings generated from the text */
+.lesson-body h2{
+  margin: 1.75rem 0 .5rem;
+  font-size: 1.35rem;
+  color: var(--ink-1);
+}
+.lesson-body p{ margin: .5rem 0; color: var(--ink-2); }
+.lesson-body ul, .lesson-body ol{ margin: .25rem 0 .75rem 1.25rem; }
+.lesson-body li{ margin: .25rem 0; }
+
+/* key/value lines like "Reading — Understanding..." */
+.lesson-body p strong{ color: var(--ink-1); }
+
+/* links */
+.lesson-body a{ color: var(--accent); text-decoration: none; }
+.lesson-body a:hover{ text-decoration: underline; }

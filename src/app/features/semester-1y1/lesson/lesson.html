@@ -1,0 +1,16 @@
+<div class="lesson-shell">
+  <article class="lesson-card">
+    <header class="lesson-header">
+      <h1 class="lesson-title">{{ lessonMeta()?.title }}</h1>
+
+      <!-- breadcrumb back to subject -->
+      <nav class="crumbs" *ngIf="subject()">
+        <a [routerLink]="['/semester-1y1']">Course</a>
+        <span>›</span>
+        <a [routerLink]="['/semester-1y1', subjectKey()]">{{ subject()?.title }}</a>
+      </nav>
+    </header>
+
+    <div class="lesson-body" [innerHTML]="content()"></div>
+  </article>
+</div>

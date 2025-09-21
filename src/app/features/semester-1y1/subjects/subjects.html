@@ -1,0 +1,18 @@
+<div class="subjects-shell">
+  <section class="subjects-card">
+    <header class="subjects-header">
+      <h1>First Semester · Year 1</h1>
+      <p class="subtitle">Choose a subject to start learning.</p>
+    </header>
+
+    <div class="grid">
+      <article class="subject" *ngFor="let s of subjects(); trackBy: trackByKey">
+        <h3>{{ s.title }}</h3>
+        <div class="meta">
+          <span class="badge">{{ s.count }} lesson{{ s.count === 1 ? '' : 's' }}</span>
+          <a class="btn" [routerLink]="['/semester-1y1', s.key]">View lessons</a>
+        </div>
+      </article>
+    </div>
+  </section>
+</div>

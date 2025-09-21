@@ -1,0 +1,63 @@
+What is a Class? - In programming, a class is a template for creating objects. It 
+defines the structure and actions of the objects. For example, if we want to create many similar 
+boxes, we can define a Box class. This class is like a blueprint for all the boxes.
+
+Example:
+
+class Box:
+    pass
+In this example, Box is a class, and we can use this class to create many Box objects. 
+Each instance of Box has similar characteristics but can keep different values.
+
+What are Getters and Setters? - To make your code more robust and flexible, you can create 
+getter and setter functions. These functions are used to get and set the values of an object’s 
+attributes.
+
+Getters allow you to bring the value of an attribute.
+Setters allow you to change the value of an attribute.
+
+Example:
+
+class Box:
+    def __init__(self, size):
+        self.size = size
+
+    def get_size(self):
+        return self.size
+
+    def set_size(self, size):
+        self.size = size
+
+In this case:
+
+get_size() gets the size of the box.
+
+set_size() changes the size of the box.
+
+Using getters and setters helps keep the code flexible for future changes.
+
+How can I understand my code? - Sometimes, code doesn't show expected results, and it’s 
+important to debug it. Debugging is the process of checking your code for errors and 
+considering the actual results.
+
+We can use the print() function to check the values of variables and see our code. 
+The console or terminal is the place to see this output.
+
+Example:
+
+print("Hello world")
+When you run this code, it displays Hello world in the terminal. 
+This is good for debugging, because you can show variables to check if they have the 
+expected values.
+
+Comprehension Questions - What's the purpose of a class?
+What's the difference between a getter and a setter?
+How do you use the print() function in Python?
+Why is debugging important in programming?
+What is the role of the console or terminal in programming?
+
+Task - Create a Class and Debugging
+Create a Python class called Car with the following attributes: brand, model, and year.
+Add a getter for the brand and a setter for the model.
+Create a Car object and print the brand and model using the getter and setter.
+Use print() statements to check if the values of brand and model are correctly stored and set.

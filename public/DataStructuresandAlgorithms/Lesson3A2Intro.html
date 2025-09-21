@@ -1,0 +1,169 @@
+What is programming? - Programming is creating a set of instructions for the computer to follow. 
+We know that the computer works as an electronic device with switches inside (transistors).
+Think about when you go in a room. 
+You need to turn on the light. And when you leave, you turn off the light.
+
+Computers use switches in a similar way - They turn on and off their transistors to track the numbers 0 and 1. 
+We call this binary, because computers use only these two numbers to track the state of the switches. 
+They’re always either on or off.
+
+A simple circuit works with these switches as the base to do basic operations - 
+like adding, subtracting, and moving around information in its memory.
+Through programming, we are, on some level, manipulating these numbers, 
+but it looks like we’re using everyday language initially.
+
+What is Python? - Python is a language that programmers use to create our programs/ instructions. 
+Since basic programs are limited to doing basic arithmetic and managing small quantities of 
+information, we use abstraction and encapsulation to allow us to give the computer more 
+complex instructions. 
+
+Python takes everyday language and translates it in real time - This provides information to the 
+computer in 1s and 0s. When this happens, we call it a scripting language. 
+When we refer to general concepts like art, we are abstracting more specific concepts, 
+like painting, photography, and music. 
+With abstraction, we can make the computer do more complex tasks without directly coding 
+it all using 1s and 0s. 
+
+Another tool for this is encapsulation - This is especially important for object oriented 
+programming, because this paradigm, or style of organizing our code, represents almost 
+everything as an object. That object can have things within it, like a box. If our object is a 
+box, then we can encapsulate smaller objects like pens, clothes, or papers, and put them 
+in our box, or larger object.
+
+How does the computer understand Python? - Python has some features such as an interpreter to 
+give the computer instructions in realtime. 
+
+How can I start programming in Python? - We can think about our program on two different levels: 
+the abstract, and the code itself. When we talk about code itself, we often refer to something 
+called syntax. 
+
+Syntax is a system we use to make the code legible not only for our interpreter, but also 
+for other programmers. You can compare it to syntax in language, an aspect of grammar. When we 
+speak to other people, we silently agree about syntax, in other words, grammar rules, and those 
+allow us to understand each other. 
+
+Similarly, syntax in Python gives us a base to create programs - On the abstract level, programmers 
+nowadays often just use object oriented programming to go from a mental image of what actions we 
+expect our code to show to the computer, to the actual program or instructions. For example, if I 
+want to make an object in Python, I first initialize it. 
+
+What is an object? - In programming, an object is an entity. It represents any concrete thing 
+you can describe with its characteristics and actions. In Python, we can create objects using a 
+template, or just directly make an object. This is instantiation.
+
+What is a characteristic of an object? - Just like in real life, objects have attributes. 
+This means that they have features or characteristics and those describe the objects. This can 
+represent the object's appearance, state, names associated with it, or basically anything with a 
+name. 
+In programming, we usually track the names of the characteristics with variables, because the 
+values associated with those names can change or vary. For example, I can have a big or small box. 
+Big and small are characteristics, or attributes, of my box. I can't write my 
+characteristics in a definitive way directly in my code, but I can reuse my code by 
+calling this attribute “size”. Then, later, if I use a different sized box, I can change the 
+size value, and avoid writing it directly when I make a new box in my code. Writing this code 
+directly is called hard coding. Hard coding is generally not very useful in object oriented 
+programming, so we tend to save our values associated with a variable. We do this using an 
+assignment operator in Python.
+
+When I write: 
+
+Size = “big”
+
+I’m using the assignment operator (equal sign) to tell Python what characteristic I want saved. 
+
+What about the actions of my object?- Some objects do things in combination with having 
+characteristics.When a child plays a lot, we call this an action. He is playful. 
+Similarly, an object can do things. 
+For example, if our object represents a car, it can be driven. 
+Actions in code are defined by functions. Just like in Math, functions do things with inputs 
+when they are executed by the programmer or computer. In Python, functions are defined with “def”.
+
+When I write: 
+
+def drive()
+
+I’m telling Python this is an action, or function, and can be executed.
+
+How do I create an object with characteristics and actions? - In Python, we use constructors to 
+make objects. We use a key word called __init__. This is two underscores, followed by init, which 
+means initiate, and another two underscores. This is actually a function, called a reserved 
+function, because it has a specific use and definition in Python.
+
+When I write: 
+
+def __init__(self):
+
+I’m telling Python: an object is later instantiated or created with this construction. 
+
+Functions need to use parentheses and colon at the end. This is because most functions have an input 
+and a body. Input is the values to start with, like a name. Body is the action of the function, 
+in this case, instantiate the object. This goes under the line with colon.
+
+What is a class? - When we want to create a template to produce many similar objects, we create 
+a class. 
+When I write: 
+
+class Box
+
+I’m telling Python: I'm using this as a template for future objects.
+
+What are some typical functions to organize my code? - We can create our functions to get values 
+and change them. These are getters and setters. The purpose of these is to make a robust code. 
+So, the code is durable and adaptable for later or later use.
+
+How can I see more clearly what my code is doing? - Sometimes, the code does not work like we 
+imagine. To see if everything is working, we need to debug the code. So, we check for bad code. 
+That code is not working as expected.
+To check if code is working as expected, we use a console. Code is created and edited in a code 
+editor, like Visual Studio Code, it can be run and appear in a console. This is usually 
+called a Terminal or Command-line. 
+When we tell the computer to execute or run our script or code, we do this in a terminal. 
+If we include a print function, this shows the code in parentheses inside the terminal on execution. 
+Print functions have their rules or syntax. To print simple text, use quotation marks.
+
+When I write:
+
+print(“Hello world”)
+
+I see this text explicitly in the terminal when I run my code.
+
+This functionality is really useful later for debugging, because sometimes variables don’t 
+contain the expected values, and that’s easy to check with print.
+
+How can I make my code easier for another programmer to understand? - We write lines of code 
+with a hashtag symbol when our notes are on one line in the editor.
+
+When I write:
+
+#Initialize the object
+
+Our interpreter ignores this line, but other programmers can see it in the code. This makes it 
+easier for them to understand the code and why it is there.
+
+Here, you can see a breakdown of a simple class that can be used to instantiate an object.
+
+class Cat:
+    def __init__(self, name, sex):
+        self._name = kitty
+        self._sex = female
+
+    def play(self, toy):
+        self.play(ball)
+
+    def getName(self):
+        return self._name
+
+    def setName(self, newName):
+        self._name = newName
+
+The instance of cat is expecting a name and sex. This is the way I defined cat for my program. These 
+attributes are passed to the __init__ constructor. These are inputs to my function, or arguments. 
+
+When a cat is created or instantiated, I need to give the code a name and sex. To associate all this 
+information with the cat I’m currently creating, I use the reserved phrase self. Self is used to associate 
+the information given to the current instance of cat, or whatever object I’m creating.
+
+My cat’s only action is play. I'm telling my function play: I want to play with a particular toy. 
+This is also passed as an argument, similar to our constructor.
+
+Another operator used here is the dot. This is used to access properties or attributes used in the object.

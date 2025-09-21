@@ -1,0 +1,83 @@
+How Can I Make My Code Easy for Another Programmer to Understand? - Good code is readable and 
+understandable. By adding comments, you can make your code clear. Comments help other programmers 
+understand the code. They don't impact execution.
+
+In Python, we use the hashtag symbol (#) to write comments - Everything after the # is ignored by 
+the Python interpreter but is visible to the programmer.
+Here, the comment explains the line of code. Example:
+
+# Initialize the object
+cat = Cat("Kitty", "female")
+
+Example - Simple Class (Cat)
+Here’s an example of a class with attributes and methods:
+
+class Cat:
+    def __init__(self, name, sex):
+        self._name = name  # Giving the cat a name
+
+    def play(self, toy):
+        print(f"{self._name} is playing with {toy}")  # The cat plays with a toy
+
+    def getName(self):
+        return self._name  # Return the name of the cat
+
+    def setName(self, newName):
+        self._name = newName  # Change the name of the cat
+
+
+In this example:
+
+__init__() is the constructor to initialize the object with a name.
+
+self is used to connect the current instance (object) to the values.
+
+The play() method allows the cat to "play" with a toy.
+
+Working with Data Structures
+
+Lists store a collection of items - The items can be numbers, strings, or other objects. 
+Lists are ordered, meaning the order of items is considered.
+
+Example:
+
+toys = ["ball", "skateboard", "string"]
+print(toys[0])  # Accessing the first item in the list
+
+A dictionary is a collection of key value pairs - This allows us to store data in a more 
+structured way. The key is like a label, and the value is the data associated with that key.
+
+Example:
+
+cat_info = {"name": "Kitty", "sex": "female", "age": 2}
+print(cat_info["name"])  # Accessing the value by key
+
+
+Control Structures - For and If
+For loops are used to repeat actions multiple times:
+
+for toy in toys:
+    print(f"The cat plays with {toy}")  # Loops over each item in the list and prints it
+
+
+If statements allow us to make decisions based on conditions:
+
+if cat_info["age"] == 1:
+    print("The cat is 1")
+else:
+    print("The cat isn't 1")
+
+
+Comprehension Questions - What's the purpose of using comments in code?
+How do you create a list in Python?
+What's the difference between a list and a dictionary?
+How does a for loop work in Python?
+What does the if statement do in Python?
+
+Task - Create a Simple Game Algorithm
+Create a simple game of a cat playing with a toy. The program:
+Stores the cat’s name and favorite toy in a dictionary.
+Uses a list to store different toys.
+Uses a for loop to simulate the cat playing with each toy.
+If the cat is playing with a favorite toy, print "The cat is excited!". 
+If not, print "The cat is not interested."
